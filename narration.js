@@ -1,0 +1,23 @@
+const narration = [
+  "Selamat datang ke Misi AI Academy. Dalam halaman ini, murid diperkenalkan kepada dunia pengaturcaraan RBT Tahun 5.",
+  "Watak utama menerima cabaran untuk menyelesaikan masalah menggunakan pemikiran komputasional.",
+  "Murid belajar bahawa algoritma ialah langkah-langkah tersusun untuk menyelesaikan sesuatu tugasan.",
+  "Arahan yang jelas membantu komputer atau robot melaksanakan tugas dengan tepat.",
+  "Setiap arahan perlu disusun mengikut urutan supaya hasil yang diperoleh betul.",
+  "Dalam misi ini, murid mengenal pasti masalah sebelum merancang penyelesaian.",
+  "Proses meleraikan masalah besar kepada bahagian kecil dinamakan leraian.",
+  "Pengecaman corak membantu murid melihat persamaan dan perbezaan dalam situasi.",
+  "Peniskalaan pula membantu murid memilih maklumat penting sahaja.",
+  "Selepas itu, murid menulis algoritma yang mudah difahami dan boleh diuji.",
+  "Carta alir boleh digunakan untuk menunjukkan aliran arahan secara visual.",
+  "Simbol mula, proses, keputusan dan tamat membantu carta alir menjadi lebih teratur.",
+  "Murid kemudian menguji arahan untuk memastikan tiada kesilapan logik.",
+  "Jika berlaku ralat, proses penyahpepijatan dilakukan untuk membetulkan arahan.",
+  "Kerjasama pasukan penting untuk berkongsi idea dan memperbaiki penyelesaian.",
+  "Teknologi kecerdasan buatan boleh membantu manusia membuat keputusan dengan lebih cepat.",
+  "Walaupun AI hebat, manusia masih perlu memberi arahan yang beretika dan bertanggungjawab.",
+  "Murid menggunakan kreativiti untuk mencipta penyelesaian yang selamat dan berguna.",
+  "Setiap misi menguatkan kemahiran berfikir secara sistematik dan yakin.",
+  "Kini murid bersedia menjawab kuiz dan menunjukkan kefahaman mereka.",
+  "Tahniah kerana melengkapkan komik. Teruskan belajar, mencuba dan mencipta dengan bijak."
+];

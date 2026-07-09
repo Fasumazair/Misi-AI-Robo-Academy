@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D47A1">
+  <meta name="description" content="MISI AI ACADEMY - Komik Pengaturcaraan RBT Tahun 5">
+  <title>MISI AI ACADEMY - KOMIK PENGATURCARAAN RBT TAHUN 5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="ai-logo" aria-hidden="true">AI</div>
+    <h1>MISI AI ACADEMY</h1>
+    <div class="loading-track"><span></span></div>
+    <p>Memuatkan komik interaktif...</p>
+  </div>
+
+  <header class="topbar">
+    <button class="brand" data-view="home" aria-label="Ke halaman utama">
+      <span class="brand-mark">AI</span>
+      <span>MISI AI ACADEMY</span>
+    </button>
+    <nav class="main-nav" aria-label="Menu utama">
+      <button data-view="home">🏠 Utama</button>
+      <button data-view="comic">📖 Komik</button>
+      <button data-view="activities">🎮 Aktiviti</button>
+      <button data-view="quiz">📝 Kuiz</button>
+      <button data-view="certificate">🏆 Sijil</button>
+      <button data-view="about">ℹ Tentang</button>
+    </nav>
+    <div class="top-actions">
+      <button id="fullscreenBtn" class="icon-btn" aria-label="Skrin penuh" title="Skrin penuh">⛶</button>
+      <button id="darkToggle" class="icon-btn" aria-label="Tukar mod gelap" title="Mod gelap">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="view cover-view active" tabindex="-1">
+      <div class="cover-copy">
+        <p class="eyebrow">eBook Interaktif RBT Tahun 5</p>
+        <h1>MISI AI ACADEMY - KOMIK PENGATURCARAAN RBT TAHUN 5</h1>
+        <p>Terokai konsep algoritma, arahan, dan pemikiran komputasional melalui komik futuristik, aktiviti, kuiz, narator AI, dan sijil digital.</p>
+        <div class="cover-actions">
+          <button class="primary-btn" id="startReading">Mula Membaca</button>
+          <button class="secondary-btn" data-view="quiz">Terus ke Kuiz</button>
+        </div>
+      </div>
+      <div class="cover-book" aria-label="Kulit buku komik">
+        <img id="coverImage" src="assets/comic/1.png" alt="Kulit buku MISI AI ACADEMY" loading="eager">
+        <div class="cover-fallback">
+          <span>AI</span>
+          <strong>KOMIK PENGATURCARAAN</strong>
+          <em>RBT TAHUN 5</em>
+        </div>
+      </div>
+    </section>
+
+    <section id="comic" class="view comic-view" tabindex="-1">
+      <aside class="side-panel" aria-label="Panel halaman komik">
+        <div class="search-row">
+          <input id="pageSearch" type="number" min="1" max="21" placeholder="Cari halaman" aria-label="Cari nombor halaman">
+          <button id="goPage">Pergi</button>
+        </div>
+        <div class="stats">
+          <strong>Statistik Bacaan</strong>
+          <span id="readTime">0 minit</span>
+          <span id="pagesRead">0 / 21 dibaca</span>
+          <span id="readPercent">0% kemajuan</span>
+        </div>
+        <div id="thumbnailList" class="thumbnail-list" aria-label="Thumbnail halaman"></div>
+      </aside>
+
+      <div class="reader-wrap">
+        <div class="reader-toolbar">
+          <button id="prevPage">Sebelumnya</button>
+          <div class="page-meter">
+            <span id="pageLabel">Halaman 1 / 21</span>
+            <input id="pageSlider" type="range" min="1" max="21" value="1" aria-label="Slider nombor halaman">
+          </div>
+          <button id="nextPage">Seterusnya</button>
+        </div>
+
+        <div class="progress-bar" aria-hidden="true"><span id="readingProgress"></span></div>
+
+        <div id="bookStage" class="book-stage" aria-label="Paparan halaman komik">
+          <div id="paperSheet" class="paper-sheet">
+            <img id="comicImage" src="assets/comic/1.png" alt="Halaman komik 1" loading="lazy">
+            <div id="pageFallback" class="page-fallback">Halaman 1</div>
+            <div class="paper-shine" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="reader-actions">
+          <button id="speakBtn">🔊 Dengar Narator</button>
+          <button id="bookmarkBtn">☆ Bookmark</button>
+          <button id="finishReading">Tamat Membaca</button>
+        </div>
+
+        <div class="note-panel">
+          <label for="stickyNote">Nota Digital Halaman Ini</label>
+          <textarea id="stickyNote" rows="4" placeholder="Tulis nota ringkas di sini..."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section id="finish" class="view finish-view" tabindex="-1">
+      <div class="finish-card">
+        <div class="stars" aria-label="Lima bintang">★★★★★</div>
+        <h2>Tahniah, misi membaca selesai!</h2>
+        <p>Anda telah menamatkan komik MISI AI ACADEMY. Teruskan cabaran dengan kuiz pengukuhan.</p>
+        <button class="primary-btn" id="rereadBtn">Ulang Baca</button>
+        <button class="secondary-btn" data-view="quiz">Teruskan ke Kuiz</button>
+      </div>
+    </section>
+
+    <section id="activities" class="view" tabindex="-1">
+      <div class="section-head">
+        <h2>Aktiviti Interaktif</h2>
+        <p>Lengkapkan aktiviti dan lihat skor automatik.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-card">
+          <h3>Cari Perkataan</h3>
+          <div id="wordBank" class="word-bank"></div>
+          <input id="wordInput" type="text" placeholder="Taip perkataan RBT" aria-label="Jawapan cari perkataan">
+          <button id="checkWord">Semak</button>
+        </article>
+        <article class="activity-card">
+          <h3>Padankan Gambar</h3>
+          <div id="matchArea" class="match-area"></div>
+        </article>
+        <article class="activity-card wide">
+          <h3>Susun Langkah Algoritma</h3>
+          <div id="algorithmSteps" class="drag-list" aria-label="Susun langkah algoritma"></div>
+          <button id="checkAlgorithm">Semak Susunan</button>
+        </article>
+      </div>
+      <p class="score-pill">Skor Aktiviti: <span id="activityScore">0</span></p>
+    </section>
+
+    <section id="quiz" class="view" tabindex="-1">
+      <div class="section-head">
+        <h2>Kuiz Pengaturcaraan</h2>
+        <p>Jawab 20 soalan untuk membuka sijil digital.</p>
+      </div>
+      <form id="quizForm" class="quiz-form"></form>
+      <button id="submitQuiz" class="primary-btn">Hantar Kuiz</button>
+      <div id="quizResult" class="quiz-result" aria-live="polite"></div>
+    </section>
+
+    <section id="certificate" class="view" tabindex="-1">
+      <div class="certificate-controls">
+        <label>Nama Murid <input id="studentName" type="text" placeholder="Masukkan nama murid"></label>
+        <button id="saveName">Simpan Nama</button>
+      </div>
+      <div id="certificateGate" class="gate"></div>
+      <div id="certificateCanvas" class="certificate" aria-label="Sijil pencapaian">
+        <p class="cert-kpm">MISI AI ACADEMY</p>
+        <h2>Sijil Pencapaian</h2>
+        <p>Dengan ini disahkan bahawa</p>
+        <strong id="certName">Nama Murid</strong>
+        <p>telah melengkapkan Komik Pengaturcaraan RBT Tahun 5 dengan markah</p>
+        <strong id="certScore">0%</strong>
+        <p id="certDate"></p>
+        <div id="qrcode" class="qr" aria-label="Kod QR sijil"></div>
+      </div>
+      <div class="cert-actions">
+        <button id="printCert">Cetak</button>
+        <button id="downloadPng">Download PNG</button>
+        <button id="downloadPdf">Download PDF</button>
+      </div>
+    </section>
+
+    <section id="about" class="view" tabindex="-1">
+      <div class="about-panel">
+        <h2>Tentang Aplikasi</h2>
+        <p>Aplikasi web statik ini dibina menggunakan HTML5, CSS3 dan Vanilla JavaScript untuk menyokong pembelajaran RBT Tahun 5 secara interaktif, responsif dan mesra aksesibiliti.</p>
+      </div>
+    </section>
+  </main>
+
+  <audio id="pageSound" preload="auto"></audio>
+  <script src="narration.js"></script>
+  <script src="quiz.js"></script>
+  <script src="qrcode.min.js"></script>
+  <script src="certificate.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+const quizQuestions = [
+  { type: "mcq", question: "Apakah maksud algoritma?", options: ["Langkah tersusun menyelesaikan masalah", "Warna pada skrin", "Nama peranti input", "Jenis fail gambar"], answer: "Langkah tersusun menyelesaikan masalah" },
+  { type: "mcq", question: "Mengapakah arahan perlu jelas?", options: ["Supaya tugas dilaksanakan tepat", "Supaya komputer menjadi berat", "Supaya fail hilang", "Supaya skrin gelap"], answer: "Supaya tugas dilaksanakan tepat" },
+  { type: "mcq", question: "Apakah fungsi carta alir?", options: ["Menunjukkan aliran langkah", "Mencetak sijil", "Membuka pembesar suara", "Menukar bateri"], answer: "Menunjukkan aliran langkah" },
+  { type: "mcq", question: "Simbol keputusan dalam carta alir biasanya menunjukkan", options: ["pilihan ya atau tidak", "tajuk buku", "nama fail", "saiz gambar"], answer: "pilihan ya atau tidak" },
+  { type: "mcq", question: "Proses mencari dan membetulkan ralat dipanggil", options: ["penyahpepijatan", "pewarnaan", "pemadaman", "pencetakan"], answer: "penyahpepijatan" },
+  { type: "mcq", question: "Leraian bermaksud", options: ["memecahkan masalah kepada bahagian kecil", "menambah bunyi", "menukar bahasa", "menutup aplikasi"], answer: "memecahkan masalah kepada bahagian kecil" },
+  { type: "mcq", question: "Pengecaman corak membantu kita", options: ["mengenal persamaan dalam masalah", "menghapuskan semua data", "mengecilkan skrin", "membuat bunyi"], answer: "mengenal persamaan dalam masalah" },
+  { type: "mcq", question: "Peniskalaan ialah proses", options: ["memilih maklumat penting", "menambah semua butiran", "mencetak halaman", "mengunci papan kekunci"], answer: "memilih maklumat penting" },
+  { type: "mcq", question: "Arahan yang salah boleh menyebabkan", options: ["hasil tidak tepat", "komik menjadi panjang", "warna hilang selama-lamanya", "nama murid berubah"], answer: "hasil tidak tepat" },
+  { type: "mcq", question: "AI perlu digunakan secara", options: ["beretika dan bertanggungjawab", "rawak dan rahsia", "tanpa semakan", "untuk menipu"], answer: "beretika dan bertanggungjawab" },
+  { type: "tf", question: "Algoritma boleh diuji dan diperbaiki.", answer: "Betul" },
+  { type: "tf", question: "Arahan komputer tidak perlu mengikut urutan.", answer: "Salah" },
+  { type: "tf", question: "Carta alir membantu idea dilihat secara visual.", answer: "Betul" },
+  { type: "tf", question: "Penyahpepijatan bermaksud menambah ralat.", answer: "Salah" },
+  { type: "tf", question: "Kerjasama boleh membantu menyelesaikan masalah.", answer: "Betul" },
+  { type: "order", question: "Susun langkah menyelesaikan masalah.", steps: ["Kenal pasti masalah", "Rancang algoritma", "Uji penyelesaian", "Baiki ralat"], answer: ["Kenal pasti masalah", "Rancang algoritma", "Uji penyelesaian", "Baiki ralat"] },
+  { type: "order", question: "Susun proses pemikiran komputasional.", steps: ["Leraian", "Pengecaman corak", "Peniskalaan", "Algoritma"], answer: ["Leraian", "Pengecaman corak", "Peniskalaan", "Algoritma"] },
+  { type: "order", question: "Susun langkah menggunakan aplikasi ini.", steps: ["Baca komik", "Buat aktiviti", "Jawab kuiz", "Muat turun sijil"], answer: ["Baca komik", "Buat aktiviti", "Jawab kuiz", "Muat turun sijil"] },
+  { type: "order", question: "Susun arahan robot bergerak ke hadapan dan berhenti.", steps: ["Mula", "Bergerak ke hadapan", "Berhenti", "Tamat"], answer: ["Mula", "Bergerak ke hadapan", "Berhenti", "Tamat"] },
+  { type: "order", question: "Susun kaedah menyemak ralat.", steps: ["Lihat hasil", "Kenal pasti ralat", "Betulkan arahan", "Uji semula"], answer: ["Lihat hasil", "Kenal pasti ralat", "Betulkan arahan", "Uji semula"] }
+];

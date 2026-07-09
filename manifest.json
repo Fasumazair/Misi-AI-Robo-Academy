@@ -1,0 +1,15 @@
+﻿{
+  "name": "MISI AI ACADEMY - Komik Pengaturcaraan RBT Tahun 5",
+  "short_name": "Misi AI",
+  "description": "eBook interaktif RBT Tahun 5 dengan komik, aktiviti, kuiz dan sijil.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D47A1",
+  "theme_color": "#0D47A1",
+  "icons": [
+    { "src": "./icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
