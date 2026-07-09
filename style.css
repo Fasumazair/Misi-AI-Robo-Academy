@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --primary: #0D47A1;
   --secondary: #1565C0;
   --gold: #FFD600;
@@ -170,6 +170,16 @@ input, textarea { width: 100%; border: 1px solid rgba(13,71,161,.25); border-rad
 .match-area { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; align-items: center; }
 .match-area span, .drag-list button { background: var(--surface); border: 1px solid rgba(13,71,161,.14); border-radius: 8px; padding: 12px; color: var(--ink); text-align: left; }
 .match-area .correct { background: rgba(255,214,0,.35); }
+.match-choice {
+  display: grid;
+  place-items: center;
+  min-height: 72px;
+}
+.match-svg {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
 .drag-list { display: grid; gap: 10px; }
 .score-pill { display: inline-block; padding: 12px 16px; background: var(--gold); color: var(--primary); border-radius: 8px; font-weight: 800; }
 
@@ -227,3 +237,4 @@ input, textarea { width: 100%; border: 1px solid rgba(13,71,161,.25); border-rad
   #certificateCanvas, #certificateCanvas * { visibility: visible; }
   #certificateCanvas { position: fixed; inset: 0; width: 100%; min-height: 100%; }
 }
+

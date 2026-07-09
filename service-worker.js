@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "misi-ai-academy-v2";
+﻿const CACHE_NAME = "misi-ai-academy-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -48,3 +48,4 @@ self.addEventListener("fetch", event => {
     })
   );
 });
+

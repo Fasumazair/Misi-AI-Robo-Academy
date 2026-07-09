@@ -190,8 +190,13 @@ function buildActivities() {
     addActivityScore(ok ? 10 : 0);
   });
 
-  const pairs = [["ðŸ¤–", "Robot"], ["ðŸ§ ", "AI"], ["ðŸ“‹", "Algoritma"]];
-  $("#matchArea").innerHTML = pairs.map(([icon, label], i) => `<button draggable="true" data-match="${label}">${icon}</button><span data-target="${label}">${label}</span>`).join("");
+  const visuals = {
+    Robot: `<svg class="match-svg" viewBox="0 0 96 96" aria-label="Gambar robot"><rect x="22" y="28" width="52" height="44" rx="10" fill="#ffffff"/><rect x="30" y="40" width="10" height="10" rx="3" fill="#0D47A1"/><rect x="56" y="40" width="10" height="10" rx="3" fill="#0D47A1"/><path d="M36 60h24" stroke="#0D47A1" stroke-width="6" stroke-linecap="round"/><path d="M48 28V14" stroke="#FFD600" stroke-width="6" stroke-linecap="round"/><circle cx="48" cy="12" r="6" fill="#FFD600"/><path d="M22 50H12M84 50H74" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/></svg>`,
+    AI: `<svg class="match-svg" viewBox="0 0 96 96" aria-label="Gambar AI"><circle cx="48" cy="48" r="30" fill="#ffffff"/><path d="M30 52c10-24 26-24 36 0M33 63h30" fill="none" stroke="#0D47A1" stroke-width="6" stroke-linecap="round"/><circle cx="35" cy="32" r="5" fill="#FFD600"/><circle cx="61" cy="32" r="5" fill="#FFD600"/><text x="48" y="58" text-anchor="middle" font-size="18" font-weight="800" fill="#0D47A1">AI</text></svg>`,
+    Algoritma: `<svg class="match-svg" viewBox="0 0 96 96" aria-label="Gambar algoritma"><rect x="24" y="14" width="48" height="18" rx="6" fill="#ffffff"/><rect x="24" y="40" width="48" height="18" rx="6" fill="#ffffff"/><rect x="24" y="66" width="48" height="18" rx="6" fill="#ffffff"/><path d="M48 32v8M48 58v8" stroke="#FFD600" stroke-width="6" stroke-linecap="round"/><path d="M35 23h26M35 49h26M35 75h26" stroke="#0D47A1" stroke-width="5" stroke-linecap="round"/></svg>`
+  };
+  const pairs = [[visuals.Robot, "Robot"], [visuals.AI, "AI"], [visuals.Algoritma, "Algoritma"]];
+  $("#matchArea").innerHTML = pairs.map(([visual, label]) => `<button class="match-choice" draggable="true" data-match="${label}">${visual}</button><span data-target="${label}">${label}</span>`).join("");
   let dragged = null;
   $$("#matchArea button").forEach(btn => btn.addEventListener("dragstart", () => dragged = btn.dataset.match));
   $$("#matchArea span").forEach(target => {
@@ -255,4 +260,5 @@ function gradeQuiz() {
   $("#quizResult").innerHTML = `<h3>Keputusan Kuiz</h3><p>Markah: ${correct}/${quizQuestions.length}</p><p>Peratus: ${percent}%</p><p>Betul: ${correct}</p><p>Salah: ${quizQuestions.length - correct}</p><ul>${corrections.join("")}</ul>`;
   Certificate.updateCertificate();
 }
+
 
